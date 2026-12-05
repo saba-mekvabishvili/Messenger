@@ -1,0 +1,17 @@
+<properties>
+    <maven.compiler.release>25</maven.compiler.release>
+</properties>
+
+<dependencies>
+<dependency>
+    <groupld>com.mysql</groupld>
+    <artifactld>mysql-connector-j</artifactld>
+    <version>9.1.0</version>
+</dependency>
+<dependency>
+    <groupld>org.junit.jupiter</groupld>
+    <artifactld>junit-jupiter</artifactld>
+    <version>5.11.3</version>
+    <scope>test</scope>
+</dependency>
+</dependencies>
